@@ -1,0 +1,33 @@
+import React from 'react'
+
+export function Card({ children, className = '' }) {
+  return (
+    <div className={`bg-white rounded-lg border border-border shadow-sm ${className}`}>
+      {children}
+    </div>
+  )
+}
+
+export function CardHeader({ children, className = '' }) {
+  return (
+    <div className={`px-6 py-4 border-b border-border ${className}`}>
+      {children}
+    </div>
+  )
+}
+
+export function CardContent({ children, className = '' }) {
+  return (
+    <div className={`px-6 py-4 ${className}`}>
+      {children}
+    </div>
+  )
+}
+
+export function CardTitle({ children, className = '' }) {
+  return (
+    <h3 className={`text-lg font-semibold text-text-primary ${className}`}>
+      {children}
+    </h3>
+  )
+}
